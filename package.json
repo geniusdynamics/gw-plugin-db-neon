@@ -20,7 +20,7 @@
 		"repository": "coworkinc/plugin-db-neon"
 	},
 	"dependencies": {
-		"@mailflare/plugin-sdk": "*",
+		"@genius/workspace-plugin-sdk": "*",
 		"@neondatabase/serverless": "^1.2.0"
 	},
 	"license": "MIT"
